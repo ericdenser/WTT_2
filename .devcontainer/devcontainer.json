@@ -1,0 +1,34 @@
+{
+  "name": "Oficina MackLeapss",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "21",
+      "installMaven": "true"
+    },
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "lts"
+    }
+  },
+  "forwardPorts": [8080, 5173],
+  "portsAttributes": {
+    "5173": {
+      "label": "Vue SPA (Frontend)",
+      "onAutoForward": "notify"
+    },
+    "8080": {
+      "label": "Spring BFF (Backend)",
+      "onAutoForward": "notify"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Vue.volar",
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-spring-boot"
+      ]
+    }
+  },
+  "postCreateCommand": "cd spa_wtt && npm install"
+}
