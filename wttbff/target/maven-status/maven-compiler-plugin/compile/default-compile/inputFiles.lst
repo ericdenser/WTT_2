@@ -1,0 +1,6 @@
+/Users/mackleaps/wtt_2/wttbff/src/main/java/br/mackenzie/mackleaps/wttbff/WttbffApplication.java
+/Users/mackleaps/wtt_2/wttbff/src/main/java/br/mackenzie/mackleaps/wttbff/config/RestClientConfig.java
+/Users/mackleaps/wtt_2/wttbff/src/main/java/br/mackenzie/mackleaps/wttbff/config/SecurityConfig.java
+/Users/mackleaps/wtt_2/wttbff/src/main/java/br/mackenzie/mackleaps/wttbff/config/TokenRelayInterceptor.java
+/Users/mackleaps/wtt_2/wttbff/src/main/java/br/mackenzie/mackleaps/wttbff/controller/ControllerBFF.java
+/Users/mackleaps/wtt_2/wttbff/src/main/java/br/mackenzie/mackleaps/wttbff/model/CharacterDTO.java
